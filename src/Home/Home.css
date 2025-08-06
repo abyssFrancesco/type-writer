@@ -1,0 +1,23 @@
+.IB{
+    border: 2px solid red;
+}
+.home-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+.text{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 20vh;
+}
+.text p{
+    font-size: 30px;
+    color: rgba(175, 175, 175, 0.87);
+}
