@@ -1,23 +1,125 @@
-.IB{
-    border: 2px solid red;
+@import url("https://fonts.googleapis.com/css2?family=Intel+One+Mono:ital,wght@0,300..700;1,300..700&family=Monomaniac+One&family=Nata+Sans:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+:root {
+  font-family: "intel one mono";
 }
-.home-box{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    height: 100vh;
-    margin: 0;
-    padding: 0;
+.IB {
+  border: 2px solid red;
 }
-.text{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 50%;
-    height: 20vh;
+
+.home-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
 }
-.text p{
-    font-size: 30px;
-    color: rgba(175, 175, 175, 0.87);
+
+.text {
+  display: flex;
+  flex-wrap: wrap; /* Permette di andare a capo se le parole occupano troppo spazio */
+  gap: 12px; /* Spazio tra le parole */
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  height: 25vh;
+  background: #ffffff1e;
+  word-break: break-word;
+  overflow-y: auto;
+}
+
+.word {
+  margin-right: 12px;
+  display: inline-block;
+}
+
+.text span {
+  font-size: 30px;
+}
+
+.text-area {
+  margin-top: 20px;
+  width: 50%;
+  height: 5vh;
+  display: flex;
+  justify-content: center;
+}
+
+.text-area input {
+  width: 100%;
+  background: #444444;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 25px;
+  font-weight: 500;
+}
+.text-area input::placeholder {
+  font-family: "intel one mono";
+}
+.keybrd {
+  margin-top: -20px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+}
+.index {
+  display: flex;
+}
+.index ul {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+}
+.index ul li {
+  display: flex;
+  align-items: center;
+  color: rgba(175, 175, 175, 0.87);
+  gap: 2px;
+}
+.keybrd img {
+  width: 100%;
+}
+
+/* Colori dinamici per le lettere */
+.correct {
+  color: rgba(34, 34, 34, 0.87);
+}
+
+.wrong {
+  color: rgb(202, 62, 62);
+}
+
+.base {
+  color: rgba(175, 175, 175, 0.87);
+}
+.azure {
+  background: #bfcbe7;
+  width: 10px;
+  height: 10px;
+}
+.blue {
+  background: #00b1eb;
+  width: 10px;
+  height: 10px;
+}
+.green {
+  background: #70c27c;
+  width: 10px;
+  height: 10px;
+}
+.orange {
+  background: #fba61d;
+  width: 10px;
+  height: 10px;
+}
+.red {
+  background: #d74547;
+  width: 10px;
+  height: 10px;
 }
